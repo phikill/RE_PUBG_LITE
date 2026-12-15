@@ -1,4 +1,10 @@
-[![discord](https://shields.io/discord/1549167235489210448?style=for-the-badge&label=OG:BG&logo=discord&labelColor=black&color=5865F2)](https://discord.gg/q9vcUTnz2u)  
+[![discord](https://shields.io/discord/1551829254751395840?style=for-the-badge&label=OG:BG&logo=discord&labelColor=black&color=5865F2)](https://discord.gg/ntb3DyQb8e)  
+
+[![discord](https://shields.io/discord/1556789607516078091?style=for-the-badge&label=OG:BG_СНГ&logo=discord&labelColor=black&color=5865F2)](https://discord.gg/gj8DavFUqY)  
+
+[![discord](https://shields.io/discord/1354474687681265674?style=for-the-badge&label=OG:BG_LATAM&logo=discord&labelColor=black&color=5865F2)](https://discord.gg/uFjnVR3qrj)  
+
+
 You can join our *Discord* server by clicking the button above.  
 
 # TORRENT MAGNETIC URL FOR PUBG LITE 1.4.2.681
